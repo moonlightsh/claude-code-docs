@@ -466,8 +466,8 @@
     "code-review-local.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-local",
       "original_md_url": "https://code.claude.com/docs/en/code-review-local.md",
-      "hash": "dc522057fc217a7b8b4dc68bcce6c6575d28b979f1bfab851592e83207ca4ac8",
-      "last_updated": "2026-12-12T02:08:45.636097"
+      "hash": "291c0ee7f9de6f42141330dbfea61b38ad576857bea8a9958af35689457911d3",
+      "last_updated": "2026-12-14T18:31:07.749459"
     },
     "code-review-pull-requests.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-pull-requests",
@@ -1365,8 +1365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-14T00:32:22.303548",
-    "fetch_duration_seconds": 123.406966,
+    "last_fetch_completed": "2026-12-14T18:32:32.812923",
+    "fetch_duration_seconds": 130.146751,
     "total_pages_discovered": 227,
     "pages_fetched_successfully": 228,
     "pages_failed": 0,
@@ -1376,7 +1376,7 @@
     "total_files": 227,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-14T00:32:22.303581",
+  "last_updated": "2026-12-14T18:32:32.812956",
   "base_url": "https://raw.githubusercontent.com/moonlightsh/claude-code-docs/main/docs/",
   "github_repository": "moonlightsh/claude-code-docs",
   "github_ref": "main",
