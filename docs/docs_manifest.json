@@ -1419,8 +1419,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-30T04:57:11.816682",
-    "fetch_duration_seconds": 127.114406,
+    "last_fetch_completed": "2026-12-30T13:41:34.834741",
+    "fetch_duration_seconds": 126.322789,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 237,
     "pages_failed": 0,
@@ -1430,7 +1430,7 @@
     "total_files": 236,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-30T04:57:11.816707",
+  "last_updated": "2026-12-30T13:41:34.834767",
   "base_url": "https://raw.githubusercontent.com/moonlightsh/claude-code-docs/main/docs/",
   "github_repository": "moonlightsh/claude-code-docs",
   "github_ref": "main",
